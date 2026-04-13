@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramritam Works</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(41, 39, 39);
+            color: white;
+            font-family: sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 60px;
+            background-color: rgb(71, 67, 67);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0px 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: aliceblue;
+        }
+
+        nav ul li a:hover {
+            color: black;
+        }
+
+        .left {
+            font-size: 1.3rem;
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            margin: 60px 0px;
+            align-items: center;
+        }
+
+        .firstsection>div {
+            width: 30%;
+        }
+
+        .leftsection {
+            font-size: 2.5rem;
+            height: 100px;
+
+        }
+
+        .rightsection img {
+            width: 110%;
+        }
+
+        .yellow {
+            color: rgb(243, 154, 31);
+        }
+
+        #element {
+            color: rgb(243, 154, 31);
+        }
+
+        .midsection {
+            width: 50%;
+            margin: 0 160px;
+            align-items: center;
+            justify-content: center;
+        }
+        .midsection .buttons{
+            padding:50px 0
+        }
+
+        .midsection .buttons .btn1 {
+            background-color: rgb(255, 106, 0);
+            padding: 12px;
+            color: aliceblue;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .midsection .buttons .btn2 {
+            background-color: rgb(255, 106, 0);
+            padding: 12px;
+            color: aliceblue;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .buttons .btn1:hover {
+            color: black;
+        }
+
+        .buttons .btn2:hover {
+            color: black;
+        }
+
+        .secondsection {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }
+
+        .secondsection {
+            font-size: 1.5rem;
+        }
+
+        .secondsection .box {
+            display: flex;
+            background: white;
+            width: 80vw;
+            height: 2px;
+            margin: 80px 0;
+        }
+
+        .secondsection .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: aliceblue;
+            margin: 0 200px;
+        }
+
+        .vertical .timeline1 img {
+            width: 70px;
+            position: relative;
+            top: -60px;
+            left: -33px;
+        }
+
+        .vertical .timeline2 img {
+            width: 60px;
+            position: relative;
+            top: -60px;
+            left: -33px;
+        }
+
+        .vertical .timeline3 img {
+            width: 60px;
+            position: relative;
+            top: -60px;
+            left: -33px;
+        }
+
+        .timeline1 .title1 {
+            font-size: 1rem;
+            position: relative;
+            top: 30px;
+            width: 200px;
+        }
+
+        .timeline1 .desc {
+            position: relative;
+            font-size: 9px;
+            top: 30px;
+            width: 150px;
+        }
+
+        .timeline2 .title2 {
+            font-size: 1rem;
+            position: relative;
+            top: 40px;
+            width: 200px;
+        }
+
+        .timeline2 .desc {
+            position: relative;
+            font-size: 9px;
+            top: 40px;
+            width: 150px;
+        }
+
+        .timeline3 .title3 {
+            font-size: 1rem;
+            position: relative;
+            top: 40px;
+            width: 200px;
+        }
+
+        .timeline3 .desc {
+            position: relative;
+            font-size: 9px;
+            top: 40px;
+            width: 150px;
+        }
+
+        .desc {
+            color: rgb(243, 154, 31);
+        }
+
+        main hr {
+            background: rgb(253, 204, 57);
+            height: 1.5px;
+            margin: 40px 80px;
+            border: 0;
+        }
+
+        footer {
+            background-color: rgb(253, 204, 57);
+
+
+        }
+
+        .foot {
+            display: flex;
+            padding: 23px 100px;
+            justify-content: space-evenly;
+        }
+
+        .foot>div {
+            width: 223px;
+        }
+
+        .foot .first {
+            color: rgb(41, 39, 39);
+        }
+
+        .foot .second {
+            color: rgb(41, 39, 39);
+        }
+
+        .foot .third {
+            color: rgb(41, 39, 39);
+        }
+
+        .foot ul {
+            list-style: none;
+        }
+
+        footer .footerrights {
+            padding: 12px 0;
+            text-align: center;
+            color: rgba(77, 66, 66, 0.677);
+        }
+    </style>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Ramritam_Works</div>
+            <div class="right">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">Projects</a></li>
+                    <li><a href="">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">
+                Hi, My name is <span class="yellow">Ramritam</span>
+                <div>And, I am a passionate</div>
+                <span id="element"></span>
+            </div>
+
+            <div class="rightsection">
+                <img src="developer.png" alt="">
+            </div>
+        </section>
+        <div class="midsection">
+            <div class="buttons">
+                <button class="btn1">
+                    Download Resume
+                </button>
+                <button class="btn2">
+                    Visit Github
+                </button>
+            </div>
+        </div>
+        <hr>
+        <section class="secondsection">
+            <span class="yellow">What i have done so far</span>
+            <h1>Work Experience</h1>
+            <div class="box">
+                <div class="vertical">
+                    <div class="timeline1">
+                        <img src="timeline1.png" alt="">
+                        <div class="title1">Cyber Security </div>
+                        <div class="title1">(2022-2023) </div>
+                        <div class="desc">Lorem ipsum dolor, sit amet consectetur adipisicing elit.</div>
+                    </div>
+                </div>
+                <div class="vertical">
+                    <div class="timeline2">
+                        <img src="timeline2.png" alt="">
+                        <div class="title2">Digital Marketing</div>
+                        <div class="title2">(2023-2024)</div>
+                        <div class="desc">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+                    </div>
+                </div>
+                <div class="vertical">
+                    <div class="timeline3">
+                        <img src="timeline3.png" alt="">
+                        <div class="title3">Full-Stack Development (Pursuing)</div>
+                        <div class="desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="foot">
+            <div class="first">
+                <h5>Ramritam's Developer Portfolio</h5>
+            </div>
+            <div class="second">
+                <ul>
+                    <li>Home</li>
+                    <li>Projects</li>
+                    <li>Services</li>
+                    <li>About</li>
+                </ul>
+            </div>
+            <div class="third">
+                <ul>
+                    <li>Home</li>
+                    <li>Projects</li>
+                    <li>Services</li>
+                    <li>About</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footerrights">
+            Copyright © www.ramritamworks.com | All rights reserved
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Full-Stack Developer', 'Video Editor', 'Learner'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
